@@ -18,5 +18,5 @@ cslearn = _bnlearn
 __all__ = getattr(_bnlearn, "__all__", [k for k in dir(_bnlearn) if not k.startswith("_")])
 __author__ = getattr(_bnlearn, "__author__", "Erdogan Tasksen")
 __email__ = getattr(_bnlearn, "__email__", "erdogant@gmail.com")
-__version__ = getattr(_bnlearn, "__version__", "1.0.0")
+__version__ = '1.0.0'
 __doc__ = getattr(_bnlearn, "__doc__", __doc__)
