@@ -13,7 +13,7 @@
 
 ###
 
-``cslearn`` is Python package for learning the graphical structure of Bayesian networks, parameter learning, inference and sampling methods. ``cslearn`` for Python contains the most-wanted pipelines. Navigate to [API documentations](https://erdogant.github.io/bnlearn/) for more detailed information.
+``cslearn`` is a Python package for learning the graphical structure of Bayesian networks, parameter learning, inference and sampling methods. ``cslearn`` for Python contains the most-wanted pipelines. Navigate to [API documentation](https://erdogant.github.io/bnlearn/) for more detailed information.
 
 **Star the [bnlearn](https://github.com/erdogant/bnlearn) repo if you like it! ⭐️**
 
